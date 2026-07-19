@@ -1,0 +1,35 @@
+# --- Testes de Comandos Simples ---
+ls
+pwd
+date
+whoami
+
+# --- Testes de Comandos com Argumentos ---
+ls -l /tmp
+echo 
+
+# --- Testes de Execução Múltipla (Sequencial/Paralelo) ---
+ls ; date ; pwd
+
+# --- Testes de Redirecionamento ---
+ls -l > lista_arquivos.txt
+cat < lista_arquivos.txt
+date >> log_execucao.txt
+
+# --- Testes de Pipes ---
+ls -l | grep ".c"
+cat lista_arquivos.txt | wc -l
+
+# --- Testes de Comandos Internos ---
+style parallel
+sleep 2 ; echo "Isso rodou em paralelo"
+style sequential
+cd ..
+pwd
+
+# --- Testes de Background ---
+sleep 10 &
+ls
+
+# --- Finalização ---
+exit
